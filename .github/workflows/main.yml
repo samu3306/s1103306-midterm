@@ -2,8 +2,6 @@ name: midterm Demo Action
 run-name: midterm Demo Action
 
 on:
-  schedule:
-    - cron: "0 8 * * *"  # UTC 上午 8:00（等同於台灣下午 4:00）
   workflow_dispatch:
 
 permissions:
